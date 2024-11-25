@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ipch/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+
+# Build izlaz (g++ / CMake)
+*.exe
+*.o
+build/
+cmake-build-*/
+pecina
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
